@@ -37,12 +37,14 @@ Currently working as AI Engineer at Notyet Studio, where I design and deploy AI 
 
 ## 🚀 Featured Projects
 
-### 🎯 [AI Data Analyst Assistant (in-progress)](https://github.com/Akram-Ebrahim/AI-Data-Analyst-Assistant)
-- Converts user queries into meaningful data analysis and insights
-- Automatically generates and executes Python code for data analysis
-- Handles missing values, inconsistencies, and data formatting issues
-- Supports multi-step conversations for deeper data exploration
-- Designed with asynchronous APIs to handle concurrent requests efficiently
+### 🎯 [AI Data Analyst Assistant](https://github.com/Akram-Ebrahim/AI-Data-Analyst-Assistant)
+- Natural language data analysis — ask questions in English or Arabic, get charts and insights
+- LLM pipeline: intent parsing → semantic validation → pandas execution
+- Bilingual support (AR/EN) with RTL/LTR UI
+- Fingerprint-based 24h trial with session isolation
+- Fully containerized with Docker, Nginx, Prometheus, and Grafana
+
+[Backend](https://github.com/Akram-Ebrahim/AI-Data-Analyst-Assistant) • [Frontend](https://github.com/Akram-Ebrahim/AI-Data-Analyst-Assistant-UI) • [Docker](https://github.com/Akram-Ebrahim/AI-Data-Analyst-Assistant-docker)
 
 ### 🎯 [LLM-based RAG System (in-progress)](https://github.com/Akram-Ebrahim/LLM-based-RAG-System)
 - Built end-to-end RAG pipeline for document-based Q&A
