@@ -1,128 +1,99 @@
 # 👋 Hi, I'm Akram Ebrahim
 
-## 🤖 LLM / Generative AI Engineer | AI Backend Systems
+## 🤖 Applied AI Engineer | LLM & Backend Systems
 
-I build production-grade AI systems powered by LLMs, focusing on scalable backend architectures, Retrieval-Augmented Generation (RAG), and real-world deployment.
+I build LLM-powered applications (RAG pipelines, agents, and the backend systems around them) and I work professionally as a full-stack software engineer. I'm looking for a software or AI engineering role where I can keep growing on both sides.
 
-Currently working as AI Engineer at Notyet Studio, where I design and deploy AI systems handling thousands of daily requests with high availability (99.5% uptime).
+Currently a Software Engineer (Full Stack) at Notyet Studio, building Next.js and TypeScript web applications, including a multi-country platform serving the UAE, Saudi Arabia and Oman.
 
 ---
 
-## 🔬 What I Do
+## 🔬 What I Work With
 
-### 🤖 Core Expertise: LLMs & Generative AI
-- RAG Systems: End-to-end pipelines (ingestion → chunking → embeddings → retrieval → generation)
-- LLM Integration: OpenAI, Cohere, Google GenAI
-- Prompt Engineering: Optimization, evaluation, and response control
-- Semantic Search: Embeddings, hybrid retrieval (Qdrant + pgvector)
-- LLM Orchestration: LangChain-based pipelines
+### 🤖 LLMs & Applied AI
+- LLM agents: LangGraph, LangChain, tool calling, structured outputs, MCP basics
+- RAG: ingestion, chunking, embeddings, semantic retrieval, reranking
+- Providers: OpenAI, Cohere, Google GenAI, Groq
+- Vector stores: Qdrant, pgvector
 
-### ⚙️ Backend AI Systems
-- APIs: FastAPI (async), RESTful services
-- Performance: Async processing, caching, latency optimization
-- Architecture: Config-driven systems (.env-based), scalable design
-- Concurrency: Handling parallel LLM requests efficiently
+### ⚙️ Backend
+- FastAPI (async), REST APIs, Node.js, Express
+- Background processing: Celery, Redis, RabbitMQ
+- Databases: PostgreSQL, MongoDB, SQLAlchemy
 
-### 🗄️ Data & Infrastructure
-- Vector DBs: Qdrant, pgvector
-- Databases: PostgreSQL, MongoDB
-- Pipelines: PDF ingestion, parsing (PyMuPDF), data preprocessing
+### 🚀 DevOps & Observability
+- Docker, Nginx, CI/CD, Git
+- Monitoring with Prometheus and Grafana
 
-### 🚀 DevOps & Production
-- Background Workers: Celery, Redis, RabbitMQ
-- Deployment: Docker, Nginx, CI/CD
-- Monitoring: Prometheus + Grafana (latency, throughput, health)
+### 🌐 Web
+- Next.js, React, TypeScript, Tailwind CSS, Sanity CMS, Vercel
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🎯 [AI Data Analyst Assistant](https://github.com/Akram-Ebrahim/AI-Data-Analyst-Assistant)
-- Natural language data analysis — ask questions in English or Arabic, get charts and insights
-- LLM pipeline: intent parsing → semantic validation → pandas execution
-- Bilingual support (AR/EN) with RTL/LTR UI
-- Fingerprint-based 24h trial with session isolation
-- Fully containerized with Docker, Nginx, Prometheus, and Grafana
+### 📧 [AI Email Support Agent](https://github.com/Akram-Ebrahim/ai-email-support-agent) (in progress)
+- LangGraph agent that reads Gmail messages, classifies them (FAQ / Order / General) and drafts replies
+- LLM-based reply validation with retries, plus human approval before anything is sent
+- FAQ retrieval with embeddings and Qdrant; new emails arrive through Gmail Pub/Sub webhooks
+- Order lookup currently uses mock data; customer memory, a worker queue and evaluation are planned
+
+### 📊 [AI Data Analyst Assistant](https://github.com/Akram-Ebrahim/AI-Data-Analyst-Assistant)
+- Ask questions in English or Arabic and get charts and insights
+- LLM pipeline: intent parsing (8 intent types), semantic validation, pandas execution
+- Bilingual RTL/LTR interface with dark mode, built with React 19 and TypeScript
+- Fingerprint-based 24-hour trial with session isolation
+- Containerized with Docker, Nginx, Prometheus and Grafana
 
 [Backend](https://github.com/Akram-Ebrahim/AI-Data-Analyst-Assistant) • [Frontend](https://github.com/Akram-Ebrahim/AI-Data-Analyst-Assistant-UI) • [Docker](https://github.com/Akram-Ebrahim/AI-Data-Analyst-Assistant-docker)
 
-### 🎯 [LLM-based RAG System (in-progress)](https://github.com/Akram-Ebrahim/LLM-based-RAG-System)
-- Built end-to-end RAG pipeline for document-based Q&A
-- Designed hybrid retrieval system (Qdrant + pgvector)
-- Implemented async APIs handling concurrent LLM requests
-- Integrated multiple providers: OpenAI, Cohere, Google GenAI
-- Added caching + background processing (Redis, Celery)
-- Built observability stack using Prometheus & Grafana
+<!--
+Uncomment only after you check that the repo is public, has no secrets, and the README says it follows a course.
 
-### 🎯 [Deep Face Detection System](https://github.com/Akram-Ebrahim/deep-face-detection)
-- Custom CNN-based face detection pipeline
-- 95%+ accuracy, real-time inference
-- End-to-end ML lifecycle (data → training → deployment)
+### 🔎 [RAG Service](https://github.com/Akram-Ebrahim/LLM-based-RAG-System) (built from a course, then extended)
+- Multi-provider RAG API (OpenAI, Cohere, Gemini) with Qdrant and pgvector
+- Celery and RabbitMQ background indexing; extended with a cross-encoder reranker
+-->
 
-### 🚗 Vehicle Detection & Counting System
-- Real-time object detection using YOLO
-- 96% accuracy on video streams
-- Optimized for real-time performance
-
-### 🧠 Brain Tumor Classification
-- Medical imaging classification using VGG16
-- Improved performance by +18% over baseline
-- Applied transfer learning & augmentation
-
-### 🏢 Intelligent Elevator System (Graduation Project)
-- OpenCV, CNN, Image Preprocessing
-- Hand gesture detection, user identification
-- Multi-model integration, real-time processing
+### 👁️ Computer Vision & ML
+- [Deep Face Detection](https://github.com/Akram-Ebrahim/deep-face-detection): custom CNN-based face detection pipeline
+- Vehicle Detection & Counting: YOLO-based, 96% detection accuracy in testing
+- Brain Tumor Classification: VGG16 with transfer learning and augmentation
+- Intelligent Elevator System (graduation project): OpenCV, CNN, hand gesture detection and user identification
 
 ---
 
-## 💼 Professional Experience
+## 💼 Experience
 
-### 🏢 Notyet Studio — AI Engineer / Deployment Specialist (2023 – Present)
-- 🚀 Built and deployed scalable AI backend systems
-- 📊 Designed high-performance APIs (async + caching + background jobs)
-- ⚡ Reduced system latency by 40%
-- 🔧 Integrated ML & LLM models into production pipelines
-- 🛠️ Implemented monitoring, logging, and reliability improvements
+### Notyet Studio: Software Engineer (Full Stack), 2024 – Present
+- Delivered ~4 production websites with Next.js, React and TypeScript, including Sergas, serving 3 countries (UAE, Saudi Arabia, Oman)
+- Managed country-specific content for 3 markets programmatically through Sanity CMS, deployed on Vercel
+- Improved page load times by moving dynamic routes to static generation, centralizing data fetching and enabling the Sanity CDN
+- Maintained and extended Sergas for 1+ year: shipped features, built REST APIs, integrated third-party APIs, ran CI/CD and fixed production bugs
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 🤖 LLM & AI
-Python • LangChain • OpenAI • Cohere • Google GenAI
-Embeddings • RAG • Semantic Search
-
-### ⚙️ Backend
-FastAPI • Node.js • Express • REST APIs • Asyncio
-
-### 🗄️ Databases
-Qdrant • pgvector • PostgreSQL • MongoDB
-
-### 🚀 DevOps
-Docker • Redis • Celery • RabbitMQ • Nginx
-CI/CD • Prometheus • Grafana
-
-### 💻 Frontend (Support)
-React • Next.js • TypeScript
+**Languages:** Python • TypeScript • JavaScript
+**AI / LLM:** LangGraph • LangChain • RAG • Embeddings • Semantic Search • Tool Calling • MCP
+**Backend:** FastAPI • asyncio • Node.js • Express • Celery • Redis • RabbitMQ
+**Databases:** PostgreSQL • MongoDB • Qdrant • pgvector
+**DevOps:** Docker • Nginx • CI/CD • Prometheus • Grafana
+**Frontend:** React • Next.js • Tailwind CSS
 
 ---
 
-## 🎓 Education & Background
+## 🎓 Education
 
-**B.Sc. in Artificial Intelligence**
-
-Kafr-Elsheikh University (2019 – 2023)
-
-GPA: 3.7
+**B.Sc. in Artificial Intelligence Sciences**, Kafr El-Sheikh University (2019 – 2023), GPA 3.7
 
 ---
 
 ## 🎯 Current Focus
-- 🔬 Building scalable RAG systems for real-world applications
-- ⚡ Optimizing LLM latency, cost, and performance
-- 🧠 Exploring advanced LLM architectures & agents
-- 🤝 Open to collaboration on Generative AI & backend AI systems
+- Building agentic systems with LangGraph and improving RAG quality
+- Strengthening backend and system design skills
+- Open to software engineering and AI engineering roles
 
 ---
 
@@ -133,18 +104,4 @@ GPA: 3.7
 [![Kaggle](https://img.shields.io/badge/Kaggle-035a7d?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/akramebrahim)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akramibrahem40@gmail.com)
 
-📍 Alexandria, Egypt | 📞 +201206017652
-
----
-
-## 💡 Key Insight
-
-- 🎯 Started as a self-taught developer
-- 🧠 Passionate about making AI accessible and practical
-- 🚀 Deployed multiple AI models from research to production
-- 📚 Continuous learner - something new every day
-- 🌍 Fluent in **Arabic** (Native) and **English**
-
----
-
-## ⭐ If you find my work helpful, consider starring my repositories!
+📍 Alexandria, Egypt • 🌍 Arabic (native), English (fluent)
